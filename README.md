@@ -64,6 +64,4 @@ The system displays detected hand landmarks and recognized gestures in real time
 
  Saidatta Khatu
 
-## Author
 
-Saidatta Khatu
